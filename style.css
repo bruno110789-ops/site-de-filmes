@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: rgb(31, 28, 28);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+  max-width: 1200px;
+  margin: auto;
+}
+
+h1{
+  font-size: 50px;
+}
+
+header {
+  background-color: black;
+  color: white;
+  padding: 20px;
+}
+
+.menu{
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+  padding-top: 30px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+#corpo{
+  max-width: 1200px;
+  margin: auto;
+}
+
+.informacao {
+    margin-top: 20px;
+    background-color: black;
+    padding: 10px;
+    color: white;
+}
+
+#Sobre{
+  text-align: center;
+  padding-bottom: 10px;
+}
+
+.destaque {
+    margin-top: 20px;
+}
+
+#Generos{
+  color: white;
+  background-color: black;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.card{
+  background-color: white;
+  list-style-position: inside; /* para colocar os números dentro da caixa */
+  border: 3px solid black;
+  margin-bottom: 8px;
+}
+
+.conteudo-card{
+  display: flex;
+  gap: 80px;
+}
+
+img{
+  max-width: 100%;
+  height: auto; /* para manter a proporção da imagem */
+}
+
+.img-responsiva{
+  max-width: 200px;
+  width: 100%;
+  height: auto;
+}
+
+h3{
+    margin-top: 0px;
+}
+
+.lista{
+    margin-top: 7px;
+    padding-left: 10px;
+}
+
+#terror{
+  color:darkred;
+  background-color: black;
+}
+
+#ficcao{
+  color:greenyellow;
+  background-color: rgb(37, 126, 37);
+}
+
+#gangster{
+  color: gray;
+  background-color: rgb(60, 59, 59);
+  height: 250px;
+}
+
+#terror .img-responsiva{
+  margin-left: 130px;
+}
+
+#gangster .img-responsiva{
+  margin-left: 110px;
+}
+
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Tablets (até 992px) */
+@media (max-width: 992px){
+  .conteudo-card{
+    gap: 40px;
+  }
+
+ .menu{
+  gap: 15px;
+ }
+
+ h1{
+  font-size: 40px;
+ }
+}
+
+/* Celulares (até 768px) */
+@media (max-width: 768px) {
+  .conteudo-card{
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .menu{
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .menu a{
+    font-size: 16px;
+  }
+
+  h1{
+    font-size: 32px;
+    text-align: center;
+  }
+
+  #terror .img-responsiva,
+  #gangster .img-responsiva{
+    margin-left: 0;
+  }
+}
